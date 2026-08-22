@@ -1,0 +1,12 @@
+{
+  "name": "truthlens-ai",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"bash scripts/start-backend.sh\" \"bash scripts/start-frontend.sh\"",
+    "dev:frontend": "bash scripts/start-frontend.sh",
+    "dev:backend": "bash scripts/start-backend.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
